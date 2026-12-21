@@ -2,7 +2,7 @@ name: ilkersevim_json_isolate
 description: >-
   Keep Flutter UIs responsive by moving large JSON work to compute while
   decoding small payloads without isolate overhead.
-version: 0.1.4
+version: 0.1.5
 repository: https://github.com/redjadet/ilkersevim_json_isolate
 homepage: https://github.com/redjadet/ilkersevim_json_isolate
 issue_tracker: https://github.com/redjadet/ilkersevim_json_isolate/issues

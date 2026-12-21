@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5
+
+- Format `lib/src/isolate_json.dart` with the Dart formatter so the package passes pub.dev formatting checks.
+- Clarify the `encodeJsonIsolate` dartdoc: strings use an isolate from 8 KiB, lists and maps from 20 elements, and other values always use `compute()`.
+- Update the README install constraint to `^0.1.5`.
+
 ## 0.1.4
 
 - Raise minimum SDK to Dart `>=3.13.0`.
